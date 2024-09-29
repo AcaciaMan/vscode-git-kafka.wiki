@@ -4,17 +4,13 @@ Add extension configuration for litesql database
 
 Will be 2 modes - with and without database
 
-Add new tab to enter search in results - any, dir, file, text, resId
-
-Concatenate with and, or, not
+Add new view to enter search in results - any, dir, file, text
 
 Dir comparison special characters
 
-Add result list with file name and ~123
+Add new view to enter filters and sorts for results from sqlite database
 
-In results add place holders - 6 characters, numbers long identifier
 
-Generate that with randoms
 
 
 
