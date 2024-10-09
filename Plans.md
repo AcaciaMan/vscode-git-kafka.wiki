@@ -1,10 +1,8 @@
-Add new view to enter filters and sorts for results from Solr database
-
-Add sort button
-
 Add cancel button
 
-Add uuid to result item
+Add clickable headers in solr results to open corresponding file line
+
+Improve return to grep results preserving div visibility and scroll to last place 
 
 
 
