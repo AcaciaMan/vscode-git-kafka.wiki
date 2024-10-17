@@ -1,6 +1,6 @@
 Add cancel button
 
-Add Tree editor
+Add Solr Tags 
 
 
 
